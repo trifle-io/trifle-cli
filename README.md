@@ -165,9 +165,9 @@ Bug reports and pull requests are welcome on GitHub at https://github.com/trifle
 
 Available under the [Elastic License 2.0](https://www.elastic.co/licensing/elastic-license). See [LICENSE](LICENSE) for details.
 
-## Testing unreleased escaped paths
+## Testing coordinated Stats changes
 
-The escaped-path changes are integrated against pushed Git commit `6ead1ebac6423758abd94b4b56ee423833bc34e4`, including the path-discovery correction. `go.mod` pins Go's resolved pseudo-version `v2.7.1-0.20260912090545-6ead1ebac642`; no package release is required.
+The CLI uses Go Stats `v2.8.1`. This release includes escaped value paths and the shared system-tracking write path.
 
 Run `GOWORK=off go test ./...` to verify the fetched dependency without a local override. For future coordinated local changes, create a temporary Go workspace containing this repository and `../trifle_stats_go`, then run `GOWORK=/absolute/path/to/go.work go test ./...`. Always repeat verification with `GOWORK=off` after updating to an actual pushed commit or release.
 
